@@ -4,8 +4,6 @@
 
 示例优先在同一主题内延续，方便后续篇章在已有代码上继续制作。
 
-第 1 至 8 篇已经完成；第 9 篇方块状态与方块行为是下一篇的起点。后续篇章可以按实际篇幅合并或拆分，但保持这里的内容依赖顺序。
-
 ## 第 1 篇：环境配置（已完成）
 
 - 安装 JDK 25 和 IntelliJ IDEA。
@@ -99,15 +97,13 @@
 
 对应官方文档：`entities/index.md`、`entities/data.md`、`entities/attributes.md`、`entities/livingentity.md`、`entities/renderer.md`
 
-## 第 9 篇：方块状态与方块行为
+## 第 9 篇：方块状态与方块行为（已完成）
 
 - 有限状态为什么适合放在方块状态中，无限状态为什么需要方块实体。
 - 声明方向、布尔值和整数等方块状态属性。
 - 根据放置方向选择状态，并为不同状态配置模型变体。
 - 通过自定义 `Block` 子类调整形状、碰撞、放置条件和右键交互。
 - 判断一段行为应该写在方块方法、事件监听器还是方块实体中。
-
-示例：制作带 `lit` 状态的示例方块 `silver_lamp`，让 `silver_scepter` 可以切换其状态，并同步改变发光和模型。
 
 对应官方文档：`blocks/index.md`、`blocks/states.md`、`concepts/events.md`
 
